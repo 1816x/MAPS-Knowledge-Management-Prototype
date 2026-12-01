@@ -1,0 +1,28 @@
+====================================================================================
+T1 General information
+QUESTION: What is the Display recovery runbook document about?
+ANSWER: TG-01 — Display recovery runbook is a technical guide document. Display recovery runbook This technical guide explains how to inspect display service health, verify the reconnect queue, read timeout logs, and restart the affected component under approved operations procedure. The runbook lists prerequisites, commands, rollback precautions, and escalation contacts.
+SOURCES:
+  TG-01 score=0.4652  Display recovery runbook
+  PP-01 score=0.1532  Incident triage and escalation process
+  IR-01 score=0.0808  Command display freezes after reconnect
+  RN-05 score=0.0559  Release 2.4.5 search deduplication
+====================================================================================
+T2 Recommendation
+QUESTION: What related documents exist for the command display reconnect freeze?
+ANSWER: The closest related documents are: TP-01 — Reproduce reconnect freeze; IR-01 — Command display freezes after reconnect; RN-01 — Release 2.4.1 reconnect correction; TG-01 — Display recovery runbook. The strongest match is TP-01, which states: Reproduce reconnect freeze This test procedure specifies prerequisites, test data, and repeatable steps: open the command display, interrupt the connection, reconnect, and measure response…
+SOURCES:
+  TP-01 score=0.3889  Reproduce reconnect freeze
+  IR-01 score=0.2833  Command display freezes after reconnect
+  RN-01 score=0.1722  Release 2.4.1 reconnect correction
+  TG-01 score=0.0970  Display recovery runbook
+====================================================================================
+T3 Free-form query
+QUESTION: After a network reconnect, the command display froze. What does the Display recovery runbook say I should review?
+ANSWER: Based on TG-01 — Display recovery runbook: Display recovery runbook This technical guide explains how to inspect display service health, verify the reconnect queue, read timeout logs, and restart the affected component under approved operations procedure. The runbook lists prerequisites, commands, rollback precautions, and escalation contacts. Related evidence: IR-01 — Command display freezes after reconnect; PP-01 — Incident triage and escalation process; TP-01 — Reproduce reconnect freeze.
+SOURCES:
+  IR-01 score=0.4296  Command display freezes after reconnect
+  TG-01 score=0.3162  Display recovery runbook
+  PP-01 score=0.1584  Incident triage and escalation process
+  TP-01 score=0.1305  Reproduce reconnect freeze
+====================================================================================

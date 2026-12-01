@@ -1,0 +1,17 @@
+MAPS Activity 4 | Evaluation of the unchanged Activity 3 recommender
+Information need: Investigate and remedy the command display freeze after network reconnect
+Seed: IR-01 | Top-K: 5 | Candidate universe: 37
+Excluded seed: IR-01 | Relevant labels: TG-01, TP-01, RN-01, PP-01
+Rank  ID     Cosine   Relevant  Title
+   1  PP-01  0.1999   Yes       Incident triage and escalation process
+   2  IR-04  0.1665   No        Alert banner missing during failover
+   3  TP-01  0.1279   Yes       Reproduce reconnect freeze
+   4  RN-01  0.1206   Yes       Release 2.4.1 reconnect correction
+   5  IR-06  0.1030   No        Export request returns error
+Confusion matrix [[TN, FP], [FN, TP]] = [[31, 2], [1, 3]]
+TN=31 FP=2 FN=1 TP=3
+Precision: 0.6000 (60.0%)
+Recall: 0.7500 (75.0%)
+F1-score: 0.6667 (66.7%)
+False negatives: TG-01
+Saved validation.csv, metrics.json, confusion_matrix.png, metrics.png

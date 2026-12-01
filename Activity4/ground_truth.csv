@@ -1,0 +1,38 @@
+id,relevant,reason
+IR-02,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-03,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-04,0,Failover alert incident; not the command-display reconnect freeze.
+IR-05,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-06,0,Export request error; unrelated to command-display recovery.
+IR-07,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-08,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-01,1,Approved recovery runbook for display reconnect failure.
+TG-02,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-03,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-04,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-05,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-06,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-07,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-08,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-01,1,Repeatable procedure reproduces the same reconnect freeze.
+TP-02,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-03,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-04,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-05,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-06,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-07,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-08,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-01,1,Release note records the correction for reconnect timeout handling.
+RN-02,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-03,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-04,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-05,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-06,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-07,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-08,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-01,1,Incident triage process explicitly addresses display freeze after reconnect.
+PP-02,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-03,0,Generic support handoff; no specific recovery or validation for this failure.
+PP-04,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-05,0,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-06,0,Generic closure review; no specific recovery or validation for this failure.

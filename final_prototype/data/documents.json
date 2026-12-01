@@ -1,0 +1,258 @@
+[
+  {
+    "id": "IR-01",
+    "title": "Command display freezes after reconnect",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Reconnect timeout",
+    "text": "Command display freezes after reconnect\n\nSupport received an incident report from an operator: the command display froze after a network reconnect. The record includes observed behavior, impact, priority high, timestamp, error logs, affected software system, and assignment to engineering for investigation."
+  },
+  {
+    "id": "IR-02",
+    "title": "Login session expires early",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Authentication",
+    "text": "Login session expires early\n\nAn operator reported a login session expiring before the configured interval. Support captured an incident ticket with reproduction context, user impact, authentication error log, severity medium, and affected access service. The engineer will investigate the reported failure."
+  },
+  {
+    "id": "IR-03",
+    "title": "Telemetry panel shows stale values",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Telemetry",
+    "text": "Telemetry panel shows stale values\n\nSupport logged an incident when the telemetry panel displayed stale values after a data feed interruption. The report records time, impacted system, symptoms, priority high, diagnostic logs, reporter, and escalation to an engineer."
+  },
+  {
+    "id": "IR-04",
+    "title": "Alert banner missing during failover",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Failover alert",
+    "text": "Alert banner missing during failover\n\nThe help desk received an incident report describing a missing alert banner during failover. The ticket states observed result, expected behavior, user impact, incident status open, priority high, evidence screenshot, and affected command software."
+  },
+  {
+    "id": "IR-05",
+    "title": "Search results duplicate records",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Duplicate search",
+    "text": "Search results duplicate records\n\nAn analyst reported duplicate entries in search results after a sync event. Support created an incident record with the observed symptom, affected index service, log excerpt, severity low, timeline, reporter, and triage assignment."
+  },
+  {
+    "id": "IR-06",
+    "title": "Export request returns error",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Export failure",
+    "text": "Export request returns error\n\nSupport documented an incident where an export request returned an error after several minutes. The ticket includes client impact, error code, request timestamp, affected reporting system, priority medium, and engineer assignment."
+  },
+  {
+    "id": "IR-07",
+    "title": "Map layer fails to load",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Map rendering",
+    "text": "Map layer fails to load\n\nAn operator contacted support because a map layer failed to load after changing filters. The incident report records steps observed by the caller, system name, screenshot evidence, severity medium, status under investigation, and diagnostic log location."
+  },
+  {
+    "id": "IR-08",
+    "title": "Notification repeats after acknowledgment",
+    "category": "Incident Report",
+    "area": "Support",
+    "concept": "Notification",
+    "text": "Notification repeats after acknowledgment\n\nA support specialist opened an incident for repeated notifications after acknowledgment. The record identifies the affected message service, user impact, priority medium, timestamp, logs, reported symptom, and ownership for engineering triage."
+  },
+  {
+    "id": "TG-01",
+    "title": "Display recovery runbook",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Reconnect timeout",
+    "text": "Display recovery runbook\n\nThis technical guide explains how to inspect display service health, verify the reconnect queue, read timeout logs, and restart the affected component under approved operations procedure. The runbook lists prerequisites, commands, rollback precautions, and escalation contacts."
+  },
+  {
+    "id": "TG-02",
+    "title": "Authentication service configuration",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Authentication",
+    "text": "Authentication service configuration\n\nThe configuration manual explains session lifetime settings and authentication service dependencies. It describes approved parameter values, configuration file locations, verification commands, access controls, and operational troubleshooting steps for administrators."
+  },
+  {
+    "id": "TG-03",
+    "title": "Telemetry feed troubleshooting",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Telemetry",
+    "text": "Telemetry feed troubleshooting\n\nThis operations runbook describes how to inspect ingestion lag, check telemetry feed health, locate processing logs, and recover a stalled pipeline. The guide includes prerequisites, diagnostic commands, decision points, and safe restart instructions."
+  },
+  {
+    "id": "TG-04",
+    "title": "Failover alert configuration",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Failover alert",
+    "text": "Failover alert configuration\n\nThe technical manual documents alert routing settings for a failover environment. Administrators can check notification rules, verify banner permissions, inspect service logs, and follow a controlled configuration and recovery procedure."
+  },
+  {
+    "id": "TG-05",
+    "title": "Search index maintenance",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Duplicate search",
+    "text": "Search index maintenance\n\nThis guide covers search index maintenance and duplicate record troubleshooting. It provides commands for index inspection, synchronization checks, backup steps, safe rebuild procedure, rollback plan, and operational escalation."
+  },
+  {
+    "id": "TG-06",
+    "title": "Report export operations",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Export failure",
+    "text": "Report export operations\n\nThe operations guide describes export worker configuration, queue monitoring, timeout settings, and storage permissions. It lists diagnostics, administrator commands, safe service recovery, and escalation criteria for failed exports."
+  },
+  {
+    "id": "TG-07",
+    "title": "Map rendering setup",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Map rendering",
+    "text": "Map rendering setup\n\nThe manual explains map layer configuration, cache refresh, filter settings, and rendering service dependencies. It includes prerequisite access, log paths, administrator verification commands, and recovery steps for a missing layer."
+  },
+  {
+    "id": "TG-08",
+    "title": "Notification queue maintenance",
+    "category": "Technical Guide",
+    "area": "Operations",
+    "concept": "Notification",
+    "text": "Notification queue maintenance\n\nThis technical runbook describes notification queue inspection, acknowledgment settings, message retry controls, and safe worker restart. It gives operations staff configuration steps, monitoring commands, and rollback precautions."
+  },
+  {
+    "id": "TP-01",
+    "title": "Reproduce reconnect freeze",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Reconnect timeout",
+    "text": "Reproduce reconnect freeze\n\nThis test procedure specifies prerequisites, test data, and repeatable steps: open the command display, interrupt the connection, reconnect, and measure response time. The expected result is a responsive display; record actual behavior, logs, pass or fail, and defect reference."
+  },
+  {
+    "id": "TP-02",
+    "title": "Verify session expiration interval",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Authentication",
+    "text": "Verify session expiration interval\n\nA QA test case defines setup, credentials, clock synchronization, and steps for measuring login session lifetime. Compare actual timeout with the expected interval, record pass or fail, attach evidence, and link the defect if the session expires early."
+  },
+  {
+    "id": "TP-03",
+    "title": "Check telemetry freshness",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Telemetry",
+    "text": "Check telemetry freshness\n\nThe reproducible test case injects a feed interruption and restoration while monitoring telemetry timestamps. Steps and expected results define freshness thresholds; testers capture actual values, pass or fail status, logs, and evidence."
+  },
+  {
+    "id": "TP-04",
+    "title": "Validate failover banner",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Failover alert",
+    "text": "Validate failover banner\n\nThis QA procedure begins with a standby node and a controlled failover event. Execute the numbered steps, verify the expected alert banner appears, collect screenshots, record actual outcome, pass or fail, and link any defect."
+  },
+  {
+    "id": "TP-05",
+    "title": "Test duplicate search filtering",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Duplicate search",
+    "text": "Test duplicate search filtering\n\nA test case seeds sample records, triggers synchronization, and runs the same search query twice. The expected result is one record per identifier. Record actual result count, pass or fail, test evidence, and defect identifier."
+  },
+  {
+    "id": "TP-06",
+    "title": "Exercise export timeout boundary",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Export failure",
+    "text": "Exercise export timeout boundary\n\nThis test procedure defines a large export dataset, environment setup, numbered execution steps, and expected completion time. QA records actual response, error code, pass or fail, logs, and a linked defect if export fails."
+  },
+  {
+    "id": "TP-07",
+    "title": "Verify map layer filters",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Map rendering",
+    "text": "Verify map layer filters\n\nThe test case sets map filters, loads the layer, and changes filter values in a repeatable sequence. Expected results specify visible tiles and response time. Record observed rendering, screenshot evidence, pass or fail, and issue link."
+  },
+  {
+    "id": "TP-08",
+    "title": "Check notification acknowledgment",
+    "category": "Test Procedure",
+    "area": "Quality Assurance",
+    "concept": "Notification",
+    "text": "Check notification acknowledgment\n\nThis QA procedure sends a test notification, acknowledges it once, waits through the retry interval, and checks for duplicates. Expected result is no repeated message. Record actual count, pass or fail, timestamps, and evidence."
+  },
+  {
+    "id": "RN-01",
+    "title": "Release 2.4.1 reconnect correction",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Reconnect timeout",
+    "text": "Release 2.4.1 reconnect correction\n\nRelease notes for version 2.4.1 describe a correction to reconnect timeout handling in the command display. The change summary cites the incident, deployment impact, compatibility, validation result, known limitations, and rollback instructions."
+  },
+  {
+    "id": "RN-02",
+    "title": "Release 2.4.2 session lifetime fix",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Authentication",
+    "text": "Release 2.4.2 session lifetime fix\n\nVersion 2.4.2 release notes announce a fix for early session expiration. The changelog identifies the corrected behavior, related incident, deployment steps, verification result, upgrade caveats, and rollback guidance."
+  },
+  {
+    "id": "RN-03",
+    "title": "Release 2.4.3 telemetry refresh",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Telemetry",
+    "text": "Release 2.4.3 telemetry refresh\n\nRelease 2.4.3 documents the telemetry refresh correction and improved feed recovery. The notes list changed components, related issue, validation status, deployment impact, remaining limitations, and rollback procedure."
+  },
+  {
+    "id": "RN-04",
+    "title": "Release 2.4.4 failover banner",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Failover alert",
+    "text": "Release 2.4.4 failover banner\n\nThe version 2.4.4 changelog records a fix to alert banner visibility during failover. It summarizes the resolved incident, package changes, test verification, deployment prerequisites, known issues, and rollback plan."
+  },
+  {
+    "id": "RN-05",
+    "title": "Release 2.4.5 search deduplication",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Duplicate search",
+    "text": "Release 2.4.5 search deduplication\n\nRelease notes for version 2.4.5 describe duplicate search result removal after synchronization. The document names the corrected issue, upgrade behavior, validation tests, deployment instructions, and rollback impact."
+  },
+  {
+    "id": "RN-06",
+    "title": "Release 2.4.6 export stability",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Export failure",
+    "text": "Release 2.4.6 export stability\n\nVersion 2.4.6 release notes summarize improved export worker timeout handling. They identify the resolved incident, performance effect, validation evidence, installation steps, remaining limitations, and rollback guidance."
+  },
+  {
+    "id": "RN-07",
+    "title": "Release 2.4.7 map layer loading",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Map rendering",
+    "text": "Release 2.4.7 map layer loading\n\nThe version 2.4.7 release note lists a correction to map layer loading with active filters. It includes the linked issue, change summary, compatibility checks, deployment impact, verification outcome, and rollback steps."
+  },
+  {
+    "id": "RN-08",
+    "title": "Release 2.4.8 notification retry",
+    "category": "Release Note",
+    "area": "Engineering",
+    "concept": "Notification",
+    "text": "Release 2.4.8 notification retry\n\nRelease 2.4.8 documents a fix for repeated notifications after acknowledgment. The changelog includes affected service, incident reference, tested result, deployment notes, known limitations, and rollback procedure."
+  }
+]

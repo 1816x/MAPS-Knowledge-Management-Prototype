@@ -1,0 +1,38 @@
+id,title,category,ground_truth_relevant,retrieved_top5,cosine_score,judgment_reason
+IR-02,Login session expires early,Incident Report,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-03,Telemetry panel shows stale values,Incident Report,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-04,Alert banner missing during failover,Incident Report,0,1,0.1665,Failover alert incident; not the command-display reconnect freeze.
+IR-05,Search results duplicate records,Incident Report,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-06,Export request returns error,Incident Report,0,1,0.1030,Export request error; unrelated to command-display recovery.
+IR-07,Map layer fails to load,Incident Report,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+IR-08,Notification repeats after acknowledgment,Incident Report,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-01,Display recovery runbook,Technical Guide,1,0,,Approved recovery runbook for display reconnect failure.
+TG-02,Authentication service configuration,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-03,Telemetry feed troubleshooting,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-04,Failover alert configuration,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-05,Search index maintenance,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-06,Report export operations,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-07,Map rendering setup,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TG-08,Notification queue maintenance,Technical Guide,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-01,Reproduce reconnect freeze,Test Procedure,1,1,0.1279,Repeatable procedure reproduces the same reconnect freeze.
+TP-02,Verify session expiration interval,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-03,Check telemetry freshness,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-04,Validate failover banner,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-05,Test duplicate search filtering,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-06,Exercise export timeout boundary,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-07,Verify map layer filters,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+TP-08,Check notification acknowledgment,Test Procedure,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-01,Release 2.4.1 reconnect correction,Release Note,1,1,0.1206,Release note records the correction for reconnect timeout handling.
+RN-02,Release 2.4.2 session lifetime fix,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-03,Release 2.4.3 telemetry refresh,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-04,Release 2.4.4 failover banner,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-05,Release 2.4.5 search deduplication,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-06,Release 2.4.6 export stability,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-07,Release 2.4.7 map layer loading,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+RN-08,Release 2.4.8 notification retry,Release Note,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-01,Incident triage and escalation process,Policy/Process,1,1,0.1999,Incident triage process explicitly addresses display freeze after reconnect.
+PP-02,Release readiness and rollback process,Policy/Process,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-03,Support to engineering handoff process,Policy/Process,0,0,,Generic support handoff; no specific recovery or validation for this failure.
+PP-04,Access review and authentication process,Policy/Process,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-05,Knowledge article update and approval process,Policy/Process,0,0,,"Different symptom, system, or generic workflow; no direct remedy for reconnect freeze."
+PP-06,Incident closure and recurrence review process,Policy/Process,0,0,,Generic closure review; no specific recovery or validation for this failure.
